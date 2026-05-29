@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Varsha Patil - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Decorative layered background scene for 3D depth -->
+<div class="bg-scene" aria-hidden="true">
+    <div class="bg-layer layer-back"></div>
+    <div class="bg-layer layer-mid"></div>
+    <div class="bg-layer layer-front"></div>
+</div>
+
+<!-- HOMEPAGE -->
+<section class="hero">
+    <div class="hero-left">
+        <h1 class="hero-name tilt para-3d">Hi, I’m Varsha Patil</h1>
+        <h2 class="hero-subtitle para-3d">Creating elegant, colorful web experiences with modern frontend design.</h2>
+        <p class="tilt para-3d">Welcome to my homepage. I build polished user interfaces with HTML, CSS, JavaScript, and React, and I love combining creativity with clean code.</p>
+        <div class="hero-actions">
+            <button class="btn-primary open-panel" data-target="about">About Me</button>
+            <button class="btn-secondary open-panel" data-target="skills">Technical Skills</button>
+            <button class="btn-secondary open-panel" data-target="contact">Contact</button>
+        </div>
+    </div>
+    <div class="hero-right">
+        <div class="hero-card tilt">
+            <h3>Featured</h3>
+            <p>Designing interactive websites with strong visual style, responsive layouts, and refined animations.</p>
+            <ul>
+                <li>Beautiful UI design</li>
+                <li>Responsive experiences</li>
+                <li>Modern frontend skills</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT ME -->
+<section id="about">
+    <h2>ABOUT ME</h2>
+
+        <div class="about-container tilt">
+        <div class="about-image">
+            <img src="varsha patil.jpeg" alt="Varsha Photo" class="tilt">
+        </div>
+
+        <div class="about-text tilt">
+            <p class="para-3d">
+                I am VARSHA PATIL, BS-MS Computer Science student 1st year at
+                Vishwa Vishwani Institute of Systems and Managements.
+                I am passionate about technology, creativity, and building modern websites.
+                I enjoy learning and exploring frontend technologies like
+                HTML, CSS, JavaScript, and React.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>TECHNICAL SKILLS</h2>
+
+    <div class="skills-grid">
+        <div class="skill-item tilt">
+            <div class="skill-label">HTML</div>
+            <div class="skill-meter">
+                <div class="skill-level html"></div>
+            </div>
+            <span class="skill-value">60%</span>
+        </div>
+        <div class="skill-item tilt">
+            <div class="skill-label">CSS</div>
+            <div class="skill-meter">
+                <div class="skill-level css"></div>
+            </div>
+            <span class="skill-value">50%</span>
+        </div>
+        <div class="skill-item tilt">
+            <div class="skill-label">JAVASCRIPT</div>
+            <div class="skill-meter">
+                <div class="skill-level js"></div>
+            </div>
+            <span class="skill-value">55%</span>
+        </div>
+        <div class="skill-item tilt">
+            <div class="skill-label">GITHUB</div>
+            <div class="skill-meter">
+                <div class="skill-level github"></div>
+            </div>
+            <span class="skill-value">60%</span>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>CONTACT FOR MORE DETAILS</h2>
+
+    <!-- PARAGRAPH 1: CONTACT INFORMATION -->
+    <div class="contact-section-wrapper">
+        <div class="contact-section-card contact-info-section">
+            <div class="section-header">
+                <h3 class="section-title">📍 Contact Information</h3>
+                <p class="section-subtitle">Get in touch with me through any of these channels</p>
+            </div>
+            
+            <div class="contact-lines">
+                <div class="contact-line tilt">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <strong>Email</strong>
+                        <p>hatkarivarshapatil@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-line tilt">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <strong>Phone</strong>
+                        <p>7794817841</p>
+                    </div>
+                </div>
+                <div class="contact-line tilt">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <strong>College</strong>
+                        <p>Vishwa Vishwani Institute</p>
+                    </div>
+                </div>
+                <div class="contact-line tilt">
+                    <i class="fas fa-book"></i>
+                    <div>
+                        <strong>Course</strong>
+                        <p>BS-MS Computer Science</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PARAGRAPH 2: SEND A MESSAGE -->
+    <div class="contact-section-wrapper">
+        <div class="contact-section-card contact-form-section">
+            <div class="section-header">
+                <h3 class="section-title">✉️ Send Me a Message</h3>
+                <div class="bright-message-banner">
+                    <span class="bright-message-text">Send me a message</span>
+                </div>
+                <p class="section-subtitle">Drop me a message and I'll get back to you soon</p>
+            </div>
+
+            <form class="contact-form" action="mailto:hatkarivarshapatil@gmail.com" method="post" enctype="text/plain">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="visitor-name"><i class="fas fa-user"></i> Name</label>
+                        <input id="visitor-name" class="contact-input" type="text" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="visitor-email"><i class="fas fa-envelope"></i> Email</label>
+                        <input id="visitor-email" class="contact-input" type="email" placeholder="your.email@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="visitor-phone"><i class="fas fa-phone"></i> Phone Number</label>
+                        <input id="visitor-phone" class="contact-input" type="tel" placeholder="+1 (555) 000-0000" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="visitor-address"><i class="fas fa-map-marker-alt"></i> Address</label>
+                        <input id="visitor-address" class="contact-input" type="text" placeholder="City, State or Address">
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="visitor-message"><i class="fas fa-comment"></i> Message</label>
+                    <p class="field-description">Please share your message in detail. I'm here to help and discuss your ideas!</p>
+                    <textarea id="visitor-message" class="contact-textarea" rows="6" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <button type="submit" class="contact-button">✉️ Send Message</button>
+            </form>
+
+            <div class="email-box">
+                <strong>📧 Email for direct contact</strong>
+                <p>hatkarivarshapatil@gmail.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PARAGRAPH 3: LETS CONNECT & BUILD TOGETHER -->
+    <div class="contact-section-wrapper">
+        <div class="contact-section-card contact-social-section">
+            <div class="section-header">
+                <h3 class="section-title">🤝 Let's Connect & Build Together</h3>
+                <p class="section-subtitle">Follow me on social media and let's collaborate</p>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://linkedin.com/in/hatkari-varsha-patil-029797403/" target="_blank" class="social-link-card tilt">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/hatkarivarshapatil-collab" target="_blank" class="social-link-card tilt">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="mailto:hatkarivarshapatil@gmail.com" class="social-link-card tilt">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+            </div>
+            
+            <p class="social-description">Feel free to reach out and connect with me. I'm always excited to collaborate and create amazing projects together!</p>
+        </div>
+    </div>
+</section>
+
+    <!-- 3D PANEL OVERLAY -->
+    <div id="panel-overlay" class="panel-overlay hidden" aria-hidden="true">
+        <div class="panel tilt" role="dialog" aria-modal="true">
+            <button class="panel-close" aria-label="Close">&times;</button>
+            <div class="panel-content"></div>
+        </div>
+    </div>
+
+<script>
+// Simple tilt effect for elements with `.tilt`
+(() => {
+    const strength = 15; // degrees
+    function handle(e){
+        const el = e.currentTarget;
+        const rect = el.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const cx = rect.width/2;
+        const cy = rect.height/2;
+        const dx = (x - cx) / cx; // -1 .. 1
+        const dy = (y - cy) / cy;
+        const rx = (-dy * strength).toFixed(2);
+        const ry = (dx * strength).toFixed(2);
+        el.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg) translateZ(0)`;
+    }
+
+    function reset(e){
+        e.currentTarget.style.transform = '';
+    }
+
+    document.querySelectorAll('.tilt').forEach(el => {
+        el.addEventListener('mousemove', handle);
+        el.addEventListener('mouseenter', handle);
+        el.addEventListener('mouseleave', reset);
+        // touch fallback: slight tilt on touch
+        el.addEventListener('touchstart', function(){ el.style.transform = 'translateY(-6px) translateZ(6px)'; }, {passive:true});
+        el.addEventListener('touchend', function(){ el.style.transform = ''; }, {passive:true});
+    });
+})();
+
+// Scroll-to-section logic for About, Skills, and Contact buttons
+(() => {
+  function scrollToSection(targetId){
+    const section = document.getElementById(targetId);
+    if(!section) return;
+    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  document.querySelectorAll('.open-panel').forEach(btn => {
+    btn.addEventListener('click', () => scrollToSection(btn.dataset.target));
+  });
+})();
+</script>
+
+</body>
+</html/>
