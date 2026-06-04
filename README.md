@@ -6,7 +6,7 @@ A small static HTML/CSS demo project. This repository contains a root demo and a
 
 - Paste your live demo URL below (replace the placeholder):
 
-	Live demo: [PASTE_YOUR_LIVE_LINK_HERE](PASTE_YOUR_LIVE_LINK_HERE)
+	Live demo: https://docs.google.com/document/d/1GWQTGI0qWaopZYoTfKa_vd1DJ1arZgA9-ogL0LfrRLQ/edit?usp=sharing
 
 	Example (GitHub Pages): https://your-username.github.io/your-repo/
 
